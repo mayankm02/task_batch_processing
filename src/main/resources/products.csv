@@ -1,0 +1,31 @@
+productId,title,description,price,discount,sale
+101,Notebook,100-page ruled notebook,50,5,true
+102,Ball Pen,Blue ink ball pen,10,0,false
+103,Water Bottle,1-litre steel bottle,350,20,true
+104,Backpack,College backpack with 2 compartments,899,50,false
+105,Headphones,Wired over-ear headphones,1299,100,true
+106,Smartphone,5.5-inch display Android smartphone,8999,10,false
+107,Keyboard,Wireless Bluetooth keyboard,1499,15,true
+108,Mouse,Wireless optical mouse,599,5,false
+109,Table Lamp,Adjustable LED desk lamp,499,10,true
+110,Laptop,15.6-inch Intel i5 laptop,45000,20,false
+111,Watch,Leather strap analog wristwatch,2999,200,true
+112,Shoes,Men's running shoes,2599,100,false
+113,T-shirt,Cotton casual T-shirt,399,50,true
+114,Jacket,Men's winter jacket,1499,25,false
+115,Charger,Fast charging USB wall charger,199,10,true
+116,Gloves,Winter woolen gloves,299,15,false
+117,Waterproof Jacket,Outdoor waterproof jacket,1799,30,true
+118,Phone Case,Soft silicone phone case,299,0,false
+119,Backpack,Travel backpack with laptop compartment,2499,50,true
+120,Camera,Digital SLR camera,24999,500,false
+121,Tablet,10-inch Android tablet,12999,10,true
+122,Fridge,200L double-door refrigerator,16999,15,false
+123,Blender,500W electric blender,1499,200,true
+124,Fan,Ceiling fan with remote,2999,200,false
+125,Sunglasses,UV protection sunglasses,899,0,true
+126,Sunglasses2,UV protection sunglasses,899,0,false
+127,Smartwatch,Waterproof fitness smartwatch,4999,15,true
+128,Earbuds,Wireless noise-cancelling earbuds,2999,10,false
+129,Desk Chair,Ergonomic office chair,7499,20,true
+130,Monitor,27-inch LED monitor,15999,25,false
